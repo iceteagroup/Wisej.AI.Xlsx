@@ -20,7 +20,7 @@
 	</PropertyGroup>
 
 	<PropertyGroup>
-		<FileVersion>4.1.0.0</FileVersion>
+		<FileVersion>4.2.0.0</FileVersion>
 		<Version>$(FileVersion)</Version>
 	</PropertyGroup>
 
